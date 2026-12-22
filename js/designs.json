@@ -1,0 +1,338 @@
+[
+ {
+  "slug": "volt-splatter",
+  "name": "Volt Splatter",
+  "category": "Splatter",
+  "palette": [
+   "#c6f432",
+   "#1d2a12"
+  ],
+  "front": [
+   935,
+   1100
+  ],
+  "back": [
+   887,
+   1100
+  ],
+  "pair": [
+   2000,
+   1160
+  ]
+ },
+ {
+  "slug": "red-line",
+  "name": "Red Line",
+  "category": "Sport",
+  "palette": [
+   "#e5231b",
+   "#140606"
+  ],
+  "front": [
+   935,
+   1100
+  ],
+  "back": [
+   887,
+   1100
+  ],
+  "pair": [
+   2000,
+   1160
+  ]
+ },
+ {
+  "slug": "cobra-strike",
+  "name": "Cobra Strike",
+  "category": "Graphic",
+  "palette": [
+   "#e0243a",
+   "#e8e6e0"
+  ],
+  "front": [
+   934,
+   1100
+  ],
+  "back": [
+   886,
+   1098
+  ],
+  "pair": [
+   2000,
+   1253
+  ]
+ },
+ {
+  "slug": "neon-riot",
+  "name": "Neon Riot",
+  "category": "Camo",
+  "palette": [
+   "#ff3dbb",
+   "#2b1a5c"
+  ],
+  "front": [
+   935,
+   1100
+  ],
+  "back": [
+   887,
+   1100
+  ],
+  "pair": [
+   2000,
+   1160
+  ]
+ },
+ {
+  "slug": "hazard",
+  "name": "Hazard",
+  "category": "Sport",
+  "palette": [
+   "#ff6a13",
+   "#d8ff00"
+  ],
+  "front": [
+   935,
+   1100
+  ],
+  "back": [
+   887,
+   1100
+  ],
+  "pair": [
+   2000,
+   1160
+  ]
+ },
+ {
+  "slug": "arctic-blue",
+  "name": "Arctic Blue",
+  "category": "Camo",
+  "palette": [
+   "#3a3fd0",
+   "#f2f2f6"
+  ],
+  "front": [
+   935,
+   1100
+  ],
+  "back": [
+   887,
+   1100
+  ],
+  "pair": [
+   2000,
+   1160
+  ]
+ },
+ {
+  "slug": "full-house",
+  "name": "Full House",
+  "category": "Graphic",
+  "palette": [
+   "#e21d2b",
+   "#f4f4f4"
+  ],
+  "front": [
+   934,
+   1100
+  ],
+  "back": [
+   887,
+   1100
+  ],
+  "pair": [
+   2000,
+   1160
+  ]
+ },
+ {
+  "slug": "blue-ribbon",
+  "name": "Blue Ribbon",
+  "category": "Graphic",
+  "palette": [
+   "#1f3fe0",
+   "#0b0b10"
+  ],
+  "front": [
+   935,
+   1100
+  ],
+  "back": [
+   887,
+   1100
+  ],
+  "pair": [
+   2000,
+   1160
+  ]
+ },
+ {
+  "slug": "toxic",
+  "name": "Toxic",
+  "category": "Sport",
+  "palette": [
+   "#1fae3c",
+   "#0a0f0a"
+  ],
+  "front": [
+   935,
+   1100
+  ],
+  "back": [
+   887,
+   1100
+  ],
+  "pair": [
+   2000,
+   1159
+  ]
+ },
+ {
+  "slug": "violet-shred",
+  "name": "Violet Shred",
+  "category": "Camo",
+  "palette": [
+   "#3b2fb0",
+   "#efe6c4"
+  ],
+  "front": [
+   934,
+   1100
+  ],
+  "back": [
+   888,
+   1100
+  ],
+  "pair": [
+   2000,
+   1160
+  ]
+ },
+ {
+  "slug": "pumpkin-raid",
+  "name": "Pumpkin Raid",
+  "category": "Graphic",
+  "palette": [
+   "#d8261c",
+   "#120808"
+  ],
+  "front": [
+   945,
+   1100
+  ],
+  "back": [
+   946,
+   1100
+  ],
+  "pair": [
+   2000,
+   1141
+  ]
+ },
+ {
+  "slug": "rosewood",
+  "name": "Rosewood",
+  "category": "Graphic",
+  "palette": [
+   "#9b2453",
+   "#e7b6c8"
+  ],
+  "front": [
+   934,
+   1100
+  ],
+  "back": [
+   887,
+   1100
+  ],
+  "pair": [
+   2000,
+   1160
+  ]
+ },
+ {
+  "slug": "ink-storm",
+  "name": "Ink Storm",
+  "category": "Splatter",
+  "palette": [
+   "#111111",
+   "#f2f2f2"
+  ],
+  "front": [
+   870,
+   1100
+  ],
+  "back": [
+   708,
+   1100
+  ],
+  "pair": [
+   2000,
+   1482
+  ]
+ },
+ {
+  "slug": "smoke-out",
+  "name": "Smoke Out",
+  "category": "Tie-Dye",
+  "palette": [
+   "#7d8792",
+   "#e8ebee"
+  ],
+  "front": [
+   978,
+   1100
+  ],
+  "back": [
+   706,
+   1100
+  ],
+  "pair": [
+   2000,
+   1451
+  ]
+ },
+ {
+  "slug": "ash",
+  "name": "Ash",
+  "category": "Tie-Dye",
+  "palette": [
+   "#2a2c2e",
+   "#d9dcdd"
+  ],
+  "front": [
+   977,
+   1100
+  ],
+  "back": [
+   706,
+   1100
+  ],
+  "pair": [
+   2000,
+   1452
+  ]
+ },
+ {
+  "slug": "riptide",
+  "name": "Riptide",
+  "category": "Tie-Dye",
+  "palette": [
+   "#2f6fd6",
+   "#e6eefb"
+  ],
+  "front": [
+   977,
+   1100
+  ],
+  "back": [
+   706,
+   1100
+  ],
+  "pair": [
+   2000,
+   1452
+  ]
+ }
+]

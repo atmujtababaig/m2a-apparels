@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://m2aapparels.com/sitemap.xml

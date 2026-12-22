@@ -1,0 +1,93 @@
+/* ==========================================================================
+   M2A Apparels — Design tokens  (v2: built only from the M2A logo)
+   Colours are the four inks in the logo file, sampled exactly:
+   black #000000 · white #FFFFFF · blaze #FF421B (the "2") · volt #D1F404 ("APPARELS")
+   Type is picked to match the logo's lettering:
+   Rubik Wet Paint  → the dripping graffiti block letters of "M2A"
+   Rubik Spray Paint→ spray-can texture for section headings
+   Sedgwick Ave Display → the hand-style tag of "APPARELS"
+   Rubik            → everything you read (same family as the paint faces)
+   ========================================================================== */
+
+:root {
+  /* ---- Logo inks ---- */
+  --black: #000000;
+  --white: #ffffff;
+  --blaze: #ff421b;
+  --volt: #d1f404;
+
+  /* ---- Surfaces: black, lifted only with white at low alpha ---- */
+  --ink: var(--black);
+  --ink-2: #0d0d0d;     /* black + 5% white */
+  --ink-3: #171717;     /* black + 9% white */
+  --ink-4: #2b2b2b;     /* black + 17% white — unlit manifesto words */
+
+  /* ---- Text: white and its tints ---- */
+  --chalk: var(--white);
+  --chalk-2: #b3b3b3;   /* white 70% */
+  --chalk-3: #7a7a7a;   /* white 48% */
+
+  --blaze-deep: #d93413;
+  --volt-deep: #a9c400;
+
+  --rule: rgba(255, 255, 255, 0.12);
+  --rule-strong: rgba(255, 255, 255, 0.28);
+
+  /* ---- Type families ---- */
+  --f-drip: "Rubik Wet Paint", "Rubik", Impact, sans-serif;
+  --f-display: "Rubik Spray Paint", "Rubik", Impact, sans-serif;
+  --f-tag: "Sedgwick Ave Display", "Rubik", cursive;
+  --f-ui: "Rubik", "Helvetica Neue", Arial, sans-serif;
+  --f-body: "Rubik", "Helvetica Neue", Arial, sans-serif;
+
+  /* ---- Type scale (fluid) ---- */
+  --fs-mega: clamp(4.5rem, 15vw, 16rem);
+  --fs-d1: clamp(3.2rem, 8.4vw, 9rem);
+  --fs-d2: clamp(2.5rem, 5.4vw, 5.6rem);
+  --fs-d3: clamp(1.7rem, 2.9vw, 2.8rem);
+  --fs-d4: clamp(1.3rem, 1.8vw, 1.7rem);
+  --fs-lead: clamp(1.1rem, 1.4vw, 1.35rem);
+  --fs-body: 1.0625rem;
+  --fs-small: 0.875rem;
+  --fs-label: 0.75rem;
+
+  --lh-tight: 0.98;
+  --lh-snug: 1.15;
+  --lh-body: 1.6;
+  --track-label: 0.14em;
+
+  /* ---- Space (4px base) ---- */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.5rem;
+  --s-6: 2rem;
+  --s-7: 3rem;
+  --s-8: 4rem;
+  --s-9: 6rem;
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+  --section: clamp(6rem, 13vw, 13rem);
+  --max: 1680px;
+
+  /* ---- Shape: the logo is a die-cut sticker — black keyline, white cut line ---- */
+  --sticker: 0 0 0 3px var(--black), 0 0 0 6px var(--white);
+  --sticker-sm: 0 0 0 2px var(--black), 0 0 0 4px var(--white);
+  --tilt: 0deg;
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);     /* GSAP "expo.out" */
+  --ease-in-out: cubic-bezier(0.76, 0, 0.24, 1); /* GSAP "power4.inOut" */
+  --ease-pop: cubic-bezier(0.3, 1.6, 0.5, 1);    /* sticker slap */
+  --t-fast: 180ms;
+  --t-med: 420ms;
+  --t-slow: 900ms;
+
+  /* ---- Layers ---- */
+  --z-grain: 90;
+  --z-splat: 80;
+  --z-nav: 60;
+  --z-modal: 70;
+  --z-loader: 100;
+  --z-cursor: 110;
+}
